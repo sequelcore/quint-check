@@ -3,6 +3,16 @@
 [![version](https://img.shields.io/npm/v/@sequelcore/quint-check?style=flat&colorA=000000&colorB=000000)](https://www.npmjs.com/package/@sequelcore/quint-check)
 [![downloads](https://img.shields.io/npm/dt/@sequelcore/quint-check.svg?style=flat&colorA=000000&colorB=000000)](https://www.npmjs.com/package/@sequelcore/quint-check)
 
+> [!WARNING]
+> **quint-check is no longer maintained.** No new releases or fixes will
+> come, and the npm package is deprecated. Quint 0.35.0 checks models
+> without Java through its Veil backend on Linux and macOS:
+> `quint verify --backend veil`. On Windows, Quint refuses that backend
+> until [verse-lab/veil#41](https://github.com/verse-lab/veil/issues/41) is
+> fixed, so use `quint verify --backend tlc` with Java. The disagreements
+> between Quint's checkers that this project found are reported upstream:
+> quint-co/quint#2070, #2072, #2073, #2074 and #2096.
+
 Check the safety invariants of [Quint](https://github.com/quint-co/quint)
 models from Node.js, without Java.
 
